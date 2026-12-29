@@ -1,17 +1,12 @@
-compileOptions {
-    sourceCompatibility = JavaVersion.VERSION_17
-    targetCompatibility = JavaVersion.VERSION_17
-}
-
-kotlinOptions {
-    jvmTarget = "17"
-}plugins {
+plugins {
     id("com.android.application")
     id("org.jetbrains.kotlin.android")
 }
+
 android {
     namespace = "ir.daftarche.yaddasht"
     compileSdk = 35
+
     defaultConfig {
         applicationId = "ir.daftarche.yaddasht"
         minSdk = 23
@@ -19,5 +14,13 @@ android {
         versionCode = 2
         versionName = "2.0"
     }
-}
 
+    compileOptions {
+        sourceCompatibility = JavaVersion.VERSION_17
+        targetCompatibility = JavaVersion.VERSION_17
+    }
+
+    kotlinOptions {
+        jvmTarget = "17"
+    }
+}
